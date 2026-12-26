@@ -1,5 +1,5 @@
 # nyxvamp - transparent variant (tmux)
-# author: zoedsoupe <zoey.spessanha@zeetech.io>
+# author: zoedsoupe <zoey@zeetech.io>
 #
 # Inherits veil colors but lets the terminal background show through
 # (status bar, windows, messages all use bg=default). Intended for

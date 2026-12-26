@@ -1,5 +1,5 @@
 # nyxvamp - jhujuba variant (tmux)
-# author: zoedsoupe <zoey.spessanha@zeetech.io>
+# author: zoedsoupe <zoey@zeetech.io>
 #
 # Pink-tinted mid-dark theme, sitting between veil and radiance.
 # Sweeter than veil, with warm pinks and coral on a plum background.

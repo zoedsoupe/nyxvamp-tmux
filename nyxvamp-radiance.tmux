@@ -1,5 +1,5 @@
 # nyxvamp - radiance variant (tmux)
-# author: zoedsoupe <zoey.spessanha@zeetech.io>
+# author: zoedsoupe <zoey@zeetech.io>
 #
 # Light theme optimized for daylight use, ensuring excellent readability
 # with deep purples and warm accents on an off-white background.

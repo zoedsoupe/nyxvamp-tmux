@@ -1,5 +1,5 @@
 # nyxvamp - veil variant (tmux)
-# author: zoedsoupe <zoey.spessanha@zeetech.io>
+# author: zoedsoupe <zoey@zeetech.io>
 #
 # Versatile theme for both day and night, featuring bright accents
 # on a dark purple background.

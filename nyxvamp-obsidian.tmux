@@ -1,5 +1,5 @@
 # nyxvamp - obsidian variant (tmux)
-# author: zoedsoupe <zoey.spessanha@zeetech.io>
+# author: zoedsoupe <zoey@zeetech.io>
 #
 # Very dark theme with near-black background and muted colors,
 # tuned for focused nighttime sessions.
